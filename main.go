@@ -34,12 +34,12 @@ func tr(inp int) {
 }
 
 func luas(r uint) (hasil float32) {
-	hasil = math.Phi * float32(r) * float32(r)
+	hasil = math.Pi * float32(r) * float32(r)
 	return hasil
 }
 
 func keliling(r uint) (hasil float32) {
-	hasil = math.Phi * float32(r)
+	hasil = math.Pi * float32(r)
 	return hasil
 }
 
