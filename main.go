@@ -14,7 +14,21 @@ func main() {
 
 	luas, keliling := hitungLingkaran(r)
 
-	fmt.Printf("Hasil luas dan lingkaran dari jari-jari %d:\nLuas = %.2f\nKeliling = %.2f", r, luas, keliling)
+	fmt.Printf("Hasil luas dan lingkaran dari jari-jari %d:\nLuas = %.2f\nKeliling = %.2f\n", r, luas, keliling)
+
+	tr(5)
+}
+
+func tr(inp int) {
+	if inp > 3{
+		for i:= 0; i<inp; i++ {
+			out := ""
+			for j:=inp; j>i; j-- {
+				out += "*"
+			} 
+			fmt.Println(out)
+		}
+	}
 }
 
 func luas(r uint) (hasil float32) {
