@@ -16,7 +16,7 @@ func main() {
 
 	fmt.Printf("Hasil luas dan lingkaran dari jari-jari %d:\nLuas = %.2f\nKeliling = %.2f\n", r, luas, keliling)
 
-	tr(5)
+	tr(2)
 }
 
 func tr(inp int) {
@@ -28,6 +28,8 @@ func tr(inp int) {
 			} 
 			fmt.Println(out)
 		}
+	} else {
+		fmt.Println("Input salah...\nMinimal input 3")
 	}
 }
 
