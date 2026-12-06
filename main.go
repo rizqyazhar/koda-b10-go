@@ -1,50 +1,33 @@
 package main
 
 import (
+	"bufio"
 	"fmt"
-	"math"
+	"os"
+	"strings"
+
+	"github.com/rizqyazhar/koda-b10-go/minitask1"
 )
 
 func main() {
-	var r uint = 10
-
-	fmt.Println(luas(r))
-
-	fmt.Println(keliling(r))
-
-	luas, keliling := hitungLingkaran(r)
-
-	fmt.Printf("Hasil luas dan lingkaran dari jari-jari %d:\nLuas = %.2f\nKeliling = %.2f\n", r, luas, keliling)
-
-	tr(2)
-}
-
-func tr(inp int) {
-	if inp > 3{
-		for i:= 0; i<inp; i++ {
-			out := ""
-			for j:=inp; j>i; j-- {
-				out += "*"
-			} 
-			fmt.Println(out)
+	scanner := bufio.NewScanner(os.Stdin)
+	for {
+		fmt.Print("\nHi, Welcome! What are you looking for?\n1: Minitask 1\n2: Minitask 2\n3: Minitask 3\n4: Minitask 4\n5: Minitask 5\n0: Exit\n>> ")
+		if !scanner.Scan() {
+			if err := scanner.Err(); err != nil {
+				fmt.Println("Error:", err)
+			}
+			return
+		} 
+		inp := strings.TrimSpace(scanner.Text())
+		switch inp {
+		case "1":
+			minitask1.Minitask1Menu()
+		default:
+			fmt.Println("We don't have that option")
 		}
-	} else {
-		fmt.Println("Input salah...\nMinimal input 3")
 	}
 }
 
-func luas(r uint) (hasil float32) {
-	hasil = math.Pi * float32(r) * float32(r)
-	return hasil
-}
 
-func keliling(r uint) (hasil float32) {
-	hasil = math.Pi * float32(r)
-	return hasil
-}
 
-func hitungLingkaran(r uint) (hluas, hkeliling float32) {
-	hluas = luas(r);
-	hkeliling = keliling(r)
-	return hluas, hkeliling
-}
