@@ -22,6 +22,9 @@ func main() {
 		} 
 		inp := strings.TrimSpace(scanner.Text())
 		switch inp {
+		case "0":
+			fmt.Println("Thank you, have a nice day!")
+			return
 		case "1":
 			minitask1.Minitask1Menu()
 		case "2":
