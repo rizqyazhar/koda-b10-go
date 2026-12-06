@@ -7,6 +7,7 @@ import (
 	"strings"
 
 	"github.com/rizqyazhar/koda-b10-go/minitask1"
+	"github.com/rizqyazhar/koda-b10-go/minitask2"
 )
 
 func main() {
@@ -23,6 +24,8 @@ func main() {
 		switch inp {
 		case "1":
 			minitask1.Minitask1Menu()
+		case "2":
+			minitask2.Minitask2Menu()
 		default:
 			fmt.Println("We don't have that option")
 		}
