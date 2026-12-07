@@ -11,6 +11,7 @@ import (
 	"github.com/rizqyazhar/koda-b10-go/internal/minitask3"
 	"github.com/rizqyazhar/koda-b10-go/internal/minitask4"
 	"github.com/rizqyazhar/koda-b10-go/internal/minitask5"
+	"github.com/rizqyazhar/koda-b10-go/internal/minitask6"
 	"github.com/rizqyazhar/koda-b10-go/internal/minitask7"
 )
 
@@ -39,6 +40,8 @@ func main() {
 			minitask4.Minitask4Menu()
 		case "5":
 			minitask5.Minitask5Menu()
+		case "6":
+			minitask6.Minitask6Menu(scanner)	
 		case "7":
 			minitask7.Minitask7Menu(scanner)
 
