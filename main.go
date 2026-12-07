@@ -10,6 +10,7 @@ import (
 	"github.com/rizqyazhar/koda-b10-go/minitask2"
 	"github.com/rizqyazhar/koda-b10-go/minitask3"
 	"github.com/rizqyazhar/koda-b10-go/minitask4"
+	"github.com/rizqyazhar/koda-b10-go/minitask5"
 )
 
 func main() {
@@ -35,6 +36,8 @@ func main() {
 			minitask3.Minitask3Menu()
 		case "4":
 			minitask4.Minitask4Menu()
+		case "5":
+			minitask5.Minitask5Menu()	
 		default:
 			fmt.Println("We don't have that option")
 		}
