@@ -6,11 +6,11 @@ import (
 	"os"
 	"strings"
 
-	"github.com/rizqyazhar/koda-b10-go/minitask1"
-	"github.com/rizqyazhar/koda-b10-go/minitask2"
-	"github.com/rizqyazhar/koda-b10-go/minitask3"
-	"github.com/rizqyazhar/koda-b10-go/minitask4"
-	"github.com/rizqyazhar/koda-b10-go/minitask5"
+	"github.com/rizqyazhar/koda-b10-go/internal/minitask1"
+	"github.com/rizqyazhar/koda-b10-go/internal/minitask2"
+	"github.com/rizqyazhar/koda-b10-go/internal/minitask3"
+	"github.com/rizqyazhar/koda-b10-go/internal/minitask4"
+	"github.com/rizqyazhar/koda-b10-go/internal/minitask5"
 )
 
 func main() {
@@ -37,7 +37,7 @@ func main() {
 		case "4":
 			minitask4.Minitask4Menu()
 		case "5":
-			minitask5.Minitask5Menu()	
+			minitask5.Minitask5Menu()
 		default:
 			fmt.Println("We don't have that option")
 		}
