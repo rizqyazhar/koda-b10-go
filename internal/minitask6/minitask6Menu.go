@@ -9,7 +9,11 @@ import (
 )
 
 func Minitask6Menu(scanner *bufio.Scanner) {
-	filePath := "./internal/minitask6/file1.txt"
+	filePaths := []string{
+		"./internal/minitask6/file1.txt",
+		"./internal/minitask6/file.txt",
+		"./internal/minitask6/",
+	}
 
 	defer func() {
 		if err := recover(); err != nil {
@@ -17,21 +21,9 @@ func Minitask6Menu(scanner *bufio.Scanner) {
 		}
 	}()
 
-	o, err := os.Open(filePath)
-	
-	if err != nil {
-		fmt.Println("Error: ", err)
+	for _,filePath := range filePaths {
+		AccessFile(filePath)
 	}
-
-	defer o.Close()
-
-	f,err := io.ReadAll(o)
-
-	if err != nil {
-		panic("Can't read the file")
-	}
-	
-	fmt.Println("\nIsi file: ", string(f))
 
 	for {
 		fmt.Print("\nAnything else?\n0: Back to Home\n>> ")
@@ -49,4 +41,22 @@ func Minitask6Menu(scanner *bufio.Scanner) {
 				fmt.Println("We don't have that option")
 			}
 		}
+}
+
+func AccessFile(filePath string) {
+	o, err := os.Open(filePath)
+	
+	if err != nil {
+		fmt.Println("\nError: ", err)
+	}
+
+	defer o.Close()
+
+	f,err := io.ReadAll(o)
+
+	if err != nil {
+		panic("Can't read the file")
+	}
+	
+	fmt.Println("\nIsi file: ", string(f))
 }
